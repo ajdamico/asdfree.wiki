@@ -90,3 +90,66 @@ https://www.federalreserve.gov/consumerscommunities/shed.htm
 ### american family health study
 
 https://afhs.isr.umich.edu/about-the-study/news/
+
+### india human development survey
+
+https://ihds.umd.edu/ round 3 expected late 2024
+
+
+
+
+### dominican republic central bank survey of income & expenses
+
+https://stackoverflow.com/questions/76683422/how-to-make-properly-designed-survey-objects
+
+https://cdn.bancentral.gov.do/documents/estadisticas/encuesta-de-gastos-e-ingresos/documents/ENGIH_2018.pdf?v=1689359502661
+
+
+
+### microsoft open research datasets
+
+https://www.microsoft.com/en-us/research/blog/announcing-microsoft-research-open-data-datasets-by-microsoft-research-now-available-in-the-cloud/
+
+
+### hud pums
+
+https://www.huduser.gov/portal/pumd/index.html
+
+https://www.huduser.gov/portal/pdrdatas_landing.html#dataset-title
+
+### seer
+
+https://datacommons.cancer.gov/data/key-datasets
+
+Hello SEER*Stat Users,
+
+We have just released US Mortality databases including 2015 deaths and Vintage 2016 US Population databases in SEER*Stat.  All Client-Server users now have access to these data within SEER*Stat.
+
+The new databases are not currently linked to any county attribute data.  New county attribute data will be made available soon and will be linked to the county-level mortality and population databases.  This will include a new set of time-dependent county attributes, which will include a Yost SES index score.  Client-server users access will automatically be updated when the attributes are available.  No email notification will be sent when this occurs.
+
+The Vintage 2016 US population data (with populations through 2016) are also now available on the seer website:  https://seer.cancer.gov/popdata/.
+
+Lastly, within the next week, two new standards for age-adjustment will automatically be added for all users in client-server mode.   These are the 2011 Canadian Standard Population and the European (EU-27 plus EFTA 2011-2030) Std Million.
+
+Regards,
+Steve
+
+SEER*Stat Technical Support
+IMS, Inc.
+seerstat@imsweb.com
+
+
+### review agricultural surveys
+
+http://www.cas.miamioh.edu/statsandstories/archives44.html
+
+### urban hrms
+
+http://hrms.urban.org/survey-instrument/index.html
+
+
+### fragile families & child wellbeing study
+
+https://fragilefamilies.princeton.edu/
+
+
