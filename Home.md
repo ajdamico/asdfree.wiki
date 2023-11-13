@@ -1,3 +1,10 @@
+### Violence Against Children and Youth Surveys (VACS)
+
+https://www.togetherforgirls.org/en/analyzing-public-vacs-data
+
+ask Dr. Picchetti @ CDC from APHA poster session for replication advice <ilg3@cdc.gov>
+
+
 ### national ambulatory care data (namcs/nhamcs)
 
 https://www.cdc.gov/nchs/ahcd/
