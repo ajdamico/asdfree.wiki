@@ -4,6 +4,31 @@ https://www.togetherforgirls.org/en/analyzing-public-vacs-data
 
 ask Dr. Picchetti @ CDC from APHA poster session for replication advice <ilg3@cdc.gov>
 
+### National Data archive on child abuse and neglect
+
+[ndacan@hhs.gov](mailto:ndacan@hhs.gov)
+
+### National Study of Long-Term Care Providers
+
+https://blogs.cdc.gov/nchs/2021/09/02/6047/
+
+### https://dataverse.unc.edu/
+
+### two surveys from the National Sample Survey Organization 
+
+Investment and Debt Survey - Rural data
+
+The situation assessment survey in 2013 and 2019
+
+
+### national study of caregiving
+
+https://nhats.org/researcher/nsoc
+
+### national household food acquisition & purchase survey
+
+https://www.ers.usda.gov/data-products/foodaps-national-household-food-acquisition-and-purchase-survey.aspx
+
 
 ### national ambulatory care data (namcs/nhamcs)
 
