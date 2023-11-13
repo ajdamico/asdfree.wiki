@@ -1,3 +1,9 @@
+### national ambulatory care data (namcs/nhamcs)
+
+https://www.cdc.gov/nchs/ahcd/
+
+
+
 ### Health Information National Trends Survey (HINTS)
 
 https://hints.cancer.gov/
@@ -71,11 +77,41 @@ The study is supported by the National Institute on Aging in the United States (
 https://www.ifpri.org/publication/bangladesh-integrated-household-survey-bihs-2018-2019
 
 
+### census tiger shapefiles
+
+https://www.census.gov/geo/maps-data/data/tiger.html
+
+with this in mind.. https://github.com/davidbrae/swmap/issues/9
+
+https://journal.r-project.org/archive/2016-2/walker.pdf
+
+
+
+### national survey of children with special health care needs
+
+https://www.cdc.gov/nchs/slaits/cshcn.htm
+looks very similar in structure to nsch
+
+### national electronic injury surveillance system (neiss)
+
+http://www.cpsc.gov/en/Research--Statistics/NEISS-Injury-Data/
+
+
+### european time use surveys
+
+https://www.mtusdata.org/mtus-action/samples
+
+### enquete emploi en continu
+
+https://www.insee.fr/fr/statistiques/2415511
+
 ### understanding america study
 
 ### global aging studies
 
 https://g2aging.org/survey-overview
+https://g2aging.org/index.php?section=page&pageid=18
+
 
 ### the family history of incarceration survey and perhaps others from cornell
 
