@@ -40,4 +40,57 @@ https://www.bde.es/wbe/en/estadisticas/temas/encuestas-hogares-individuos/encues
 
 ###  uruguay: continuous household survey (chs)
 
+### review nassda for additional datasets
+
+https://nassda.org/
+
+### annual survey of refugees
+
+https://www.acf.hhs.gov/orr/programs/refugees/annual-survey-refugees
+
+### cnef cross national equivalent file
+
+### the world bank's Living Standards Measurement Study: High-Frequency Phone Surveys
+
+Initially motivated by the COVID-19 pandemic, high-frequency phone surveys have been rolled out rapidly across low- and middle-income countries with otherwise limited past experience with phone-based data collection. In view of the slow-down in face-to-face survey data collection, phone surveys, have fulfilled important gaps in evidence and knowledge regarding the impacts of and responses to the pandemic. Now in the third year of the pandemic, phone surveys continue to respond to evolving data needs not only regarding the COVID-19 pandemic but also emerging, large-scale, covariant health and economic shocks. This presentation will provide an overview of the World Bank Living Standards Measurement Study (LSMS)’s program on longitudinal high-frequency phone surveys, which have been implemented in Burkina Faso, Ethiopia, Malawi, Nigeria, Tanzania and Uganda since April 2020 by the respective national statistical office (NSO) in each country. Each phone survey relied on a pre-COVID-19 household survey as a sampling frame, and except in the case of Burkina Faso, the sampling frame was the existing longitudinal face-to-face survey that has been supported by the LSMS. The presentation will share the design- and implementation-related experience to date; a summary of selected research based on longitudinal phone and face-to-face survey data; and future LSMS plans regarding data collection and methodological research pertaining to phone surveys/mixed mode data collection in longitudinal household surveys.
+
+
+### The Mexican Health and Aging Study: Its Potential for National and Cross-National Research on Aging
+
+The Mexican Health and Aging Study (MHAS) follows a sample of adults aged 50 and older with national and urban/rural representation from Mexico (n~15,000). Wave 1 was completed in 2001 and wave 6 in 2021. Sample refreshers were added in 2012 and 2018 to once again represent adults aged 50 and older. MHAS is one of the sister studies of the U.S. Health and Retirement Study (HRS) and applies similar core survey protocols and instruments adapted to the Mexican context.
+
+The study now supports ancillary studies, including sub-samples for physical performance, detailed cognitive function (applying the harmonized cognitive aging protocol HCAP), and with blood and saliva biomarkers for genetics, and hair for metal exposures. The study data bases have been linked to other data at the community level, including historical population census variables, health services census, air pollution from monitoring stations, mortality rates, and social
+programs enrollment.
+
+The study is supported by the National Institute on Aging in the United States (grant AG018016) and the Statistical Bureau (INEGI) in Mexico. Data sets and documentation are available free of charge in [www.MHASweb.org](http://www.mhasweb.org/) in English or [www.ENASEM.org (http://www.enasem.org/) in Spanish. The website includes a search engine for a list of more than 300 publications that have used the databases.
+
+
+
+### bangladesh integrated household survey
+
+https://www.ifpri.org/publication/bangladesh-integrated-household-survey-bihs-2018-2019
+
+
+### understanding america study
+
+### global aging studies
+
+https://g2aging.org/survey-overview
+
+### the family history of incarceration survey and perhaps others from cornell
+
+https://ropercenter.cornell.edu/ipoll/study/31115615
+https://ropercenter.cornell.edu/
+https://cedatos.com/
+
+# shed
+
+https://www.federalreserve.gov/consumerscommunities/shed.htm
+
+
+
+
+
+
+
 
