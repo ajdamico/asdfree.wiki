@@ -152,4 +152,62 @@ http://hrms.urban.org/survey-instrument/index.html
 
 https://fragilefamilies.princeton.edu/
 
+### eurobarometer public opinion microdata
+
+http://ec.europa.eu/COMMFrontOffice/PublicOpinion/index.cfm/Survey/getSurveyDetail/instruments/STANDARD/surveyKy/2098
+
+### taxsim
+
+http://users.nber.org/~taxsim/
+
+
+### consumer pyramids survey of india
+
+http://www.icpsr.umich.edu/icpsrweb/DSDR/studies/36782?utm_source=Ann&utm_medium=FB-TW&utm_campaign=CPS2014-release
+
+https://dupri.duke.edu/research/center-monitoring-indian-economy-cmie-data
+
+### british constituency dataset
+
+### European Health Interview & Health Examination Surveys Database
+
+https://hishes.wiv-isp.be/index.php?hishes=home
+
+### rand surveys
+
+http://www.rand.org/pubs/tools.html
+
+### nces surveys
+
+datasets to add are https://nces.ed.gov/training/datauser/
+
+
+more datasets to review at http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0158120
+
+### bjs public surveys
+
+### employer-household dynamics
+
+https://lehd.ces.census.gov/data/
+
+### election & polling datasets (both surveys & state microdata)
+
+https://www.loc.gov/rr/program/bib/elections/statistics.html
+
+
+### national health & aging trends study
+
+https://www.nhatsdata.org/Project/PubUseFiles.aspx
+
+The National Health and Aging Trends Study (NHATS) is pleased to announce that Round 6 final data files are now available at [www.nhatsdata.org](http://www.nhatsdata.org/). Updated Sample Person (SP), Other Person (OP), and Tracker files are available in both SAS and Stata formats. Updated documentation, including a revised User Guide, a technical paper on round 6 weights, revised crosswalk between the instruments and the codebook, and a crosswalk of changes from the beta to final version, can be found on our website http://www.nhats.org/.
+
+### USPS data - everything available from the postal service
+
+possibly overlaps with hud -- https://www.huduser.gov/portal/datasets/usps.html
+
+
+
+
+
+
 
