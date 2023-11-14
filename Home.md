@@ -4,6 +4,10 @@ https://www.togetherforgirls.org/en/analyzing-public-vacs-data
 
 ask Dr. Picchetti @ CDC from APHA poster session for replication advice <ilg3@cdc.gov>
 
+### pregnancy risk assessment monitoring system
+
+https://www.cdc.gov/prams/index.htm
+
 ### National Data archive on child abuse and neglect
 
 [ndacan@hhs.gov](mailto:ndacan@hhs.gov)
