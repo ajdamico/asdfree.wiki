@@ -4,6 +4,10 @@ https://www.togetherforgirls.org/en/analyzing-public-vacs-data
 
 ask Dr. Picchetti @ CDC from APHA poster session for replication advice <ilg3@cdc.gov>
 
+### National Longitudinal Survey of Public Health Systems
+
+ask glen.mays@cuanschultz.edu for help matching published statistics
+
 ### knhanes
 
 publicly available from cdc korea
