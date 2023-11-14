@@ -199,6 +199,10 @@ https://www.huduser.gov/portal/pumd/index.html
 
 https://www.huduser.gov/portal/pdrdatas_landing.html#dataset-title
 
+the public housing program building shapefile and anusha.ban@slu.edu has analyzed this and created a map
+
+https://hudgis-hud.opendata.arcgis.com/datasets/HUD::public-housing-buildings-2/about
+
 ### seer
 
 https://datacommons.cancer.gov/data/key-datasets
