@@ -12,6 +12,10 @@ ask glen.mays@cuanschultz.edu for help matching published statistics
 
 publicly available from cdc korea
 
+### future of families & child wellbeing study
+
+ffcws.princeton.edu
+
 
 ### pregnancy risk assessment monitoring system
 
@@ -238,9 +242,6 @@ http://www.cas.miamioh.edu/statsandstories/archives44.html
 http://hrms.urban.org/survey-instrument/index.html
 
 
-### fragile families & child wellbeing study
-
-https://fragilefamilies.princeton.edu/
 
 ### eurobarometer public opinion microdata
 
