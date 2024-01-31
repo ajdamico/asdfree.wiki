@@ -8,6 +8,10 @@ ask Dr. Picchetti @ CDC from APHA poster session for replication advice <ilg3@cd
 
 ask glen.mays@cuanschultz.edu for help matching published statistics
 
+### Household Finance and Consumption Survey (HFCS)
+
+https://www.ecb.europa.eu/stats/ecb_surveys/hfcs/html/index.en.html
+
 ### knhanes
 
 publicly available from cdc korea
