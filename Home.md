@@ -1,7 +1,3 @@
-### nchs rapid surveys system
-
-https://www.cdc.gov/nchs/rss/data.html
-
 ### Violence Against Children and Youth Surveys (VACS)
 
 https://www.togetherforgirls.org/en/analyzing-public-vacs-data
