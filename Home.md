@@ -19,6 +19,11 @@ https://data.hrsa.gov/topics/health-systems/organ_donation_opinion_survey-data
 ffcws.princeton.edu
 
 
+### Survey of Working Arrangements and Attitudes
+
+https://wfhresearch.com/gswadata/
+https://wfhresearch.com/data/
+
 ### pregnancy risk assessment monitoring system
 
 https://www.cdc.gov/prams/index.htm
