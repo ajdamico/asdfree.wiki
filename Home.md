@@ -2,6 +2,10 @@
 
 ask glen.mays@cuanschultz.edu for help matching published statistics
 
+### national agricultural workers survey
+
+https://www.dol.gov/agencies/eta/national-agricultural-workers-survey/data
+
 ### Household Finance and Consumption Survey (HFCS)
 
 https://www.ecb.europa.eu/stats/ecb_surveys/hfcs/html/index.en.html
