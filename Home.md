@@ -1,3 +1,7 @@
+### reverted publications
+
+https://github.com/ajdamico/asdfree/tree/master/unpublished%20metadata
+
 ### National Longitudinal Survey of Public Health Systems
 
 ask glen.mays@cuanschultz.edu for help matching published statistics
