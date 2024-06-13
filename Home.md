@@ -2,17 +2,21 @@
 
 https://github.com/ajdamico/asdfree/tree/master/unpublished%20metadata
 
+### national agricultural workers survey
+
+https://www.dol.gov/agencies/eta/national-agricultural-workers-survey/data
+
+## national sample survey of registered nurses
+
+## NSOAAP 
+
 Evaluation@acl.hhs.gov said NSOAAP microdata to be posted in autumn 2024
 https://agid.acl.gov/
 
 
 ### National Longitudinal Survey of Public Health Systems
 
-ask glen.mays@cuanschultz.edu for help matching published statistics
-
-### national agricultural workers survey
-
-https://www.dol.gov/agencies/eta/national-agricultural-workers-survey/data
+e-mailed glen.mays@cuanschultz.edu for help matching published statistics
 
 ### Household Finance and Consumption Survey (HFCS)
 
