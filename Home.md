@@ -8,8 +8,7 @@ https://www.dol.gov/agencies/eta/national-agricultural-workers-survey/data
 
 ## national sample survey of registered nurses
 
-## NSOAAP 
-
+## NSOAAP
 Evaluation@acl.hhs.gov said NSOAAP microdata to be posted in autumn 2024
 https://agid.acl.gov/
 
