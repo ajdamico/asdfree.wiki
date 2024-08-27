@@ -1,8 +1,3 @@
-### national agricultural workers survey
-
-https://www.dol.gov/agencies/eta/national-agricultural-workers-survey/data
-
-### national sample survey of registered nurses
 
 ### NSF family of surveys
 
