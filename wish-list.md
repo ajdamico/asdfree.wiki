@@ -6,6 +6,10 @@ https://www.understandingsociety.ac.uk/documentation/access-data/
 
 https://beta.ukdataservice.ac.uk/datacatalogue/studies/study?id=6614
 
+## Household, Income and Labour Dynamics in Australia Survey (HILDA)
+
+https://dataverse.ada.edu.au/dataverse/DSSLongitudinalStudies
+
 ## monitoring the future survey
 
 https://www.icpsr.umich.edu/web/NAHDAP/series/35
