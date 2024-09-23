@@ -1,6 +1,6 @@
 ## cnef cross national equivalent file
 
-## understanding society: the uk household longitudinal survey
+## understanding society: the uk household longitudinal survey (heir to british household panel survey)
 
 https://www.understandingsociety.ac.uk/documentation/access-data/
 
