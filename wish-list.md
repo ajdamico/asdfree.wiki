@@ -3,6 +3,7 @@
 ## understanding society: the uk household longitudinal survey (heir to british household panel survey)
 
 https://www.understandingsociety.ac.uk/documentation/access-data/
+https://beta.ukdataservice.ac.uk/datacatalogue/studies/study?id=6614
 
 ## monitoring the future survey
 
