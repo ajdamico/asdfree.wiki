@@ -28,6 +28,10 @@ https://agid.acl.gov/
 
 https://www.atlantafed.org/banking-and-payments/consumer-payments/survey-and-diary-of-consumer-payment-choice/2023-survey-and-diary#Tab3
 
+### National Couples’ Health and Time Study
+
+https://pop.umn.edu/data/nchat
+
 
 ### National Longitudinal Survey of Public Health Systems
 
