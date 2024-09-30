@@ -50,7 +50,7 @@ Course participants will discuss any publication history or experience using any
 
 (The participants might collectively agree on which dataset they have most familiarity with or interest in.)
 
-Each dataset presented on asdfree includes three major components: 1. Download automation or data acquisition; 2. Helpfully-noted analysis examples; 3. Replication of published estimates to prove correct methodology.  We will walk through each of these segments for one dataset, with participants testing out the same R code on their local laptops  Given the high similarity of the structure of each dataset, participants will ideally quickly understand that once they are able to get started using any of these entries, it's quite simple to apply the same knowledge to *all* of these entries.
+Each dataset presented on asdfree includes three major components: 1. Download automation or data acquisition; 2. Helpfully-noted analysis examples; 3. Replication of published estimates to prove correct methodology.  We will walk through each of these segments for one dataset, with participants testing out the same R code on their local laptops.  Given the high similarity of the structure of each dataset, participants will ideally quickly understand that once they are able to get started using any of these entries, it's quite simple to apply the same knowledge to *all* of these entries.
 
 
 ### BREAK FOR SNACKS!
