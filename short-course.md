@@ -30,7 +30,6 @@ Researchers interested in conducting original research with the extremely rich a
 Both beginner or advanced R users are welcome, however some understanding of R syntax will be helpful depending on the complexity of the microdata chosen.  The instructor will attempt to guide participants toward datasets appropriate for their coding skill level.
 
 
-
 ### 30 minute lecture introducing complex sampling:
 
 1. The NHANES mobile examination center performs in-person dental examinations and blood labs on a representative sample of the country but not a simple random sample of the country
@@ -42,27 +41,16 @@ Both beginner or advanced R users are welcome, however some understanding of R s
 Fundamentally, a complex sample survey aims to save money on the transportation costs of its interviewers by sampling geographies first and then people (or businesses or structures) within the geographies.  So instead of sampling individuals nationwide, a survey administrator samples twenty towns and cities across the country, and then within those geographic areas, again samples multiple individuals.  Nationwide, everyone still has the same probability of being sampled, but once the first stage of sampling occurs - when geographies are sampled - then suddenly the residents of those sampled geographies have a much higher probability of inclusion and everyone else's inclusion probability goes to zero.  But now, instead of sending an in-person survey team to ten thousand different interviews across the country, they'll only need to travel to twenty.  Suddenly, the survey interviewer transportation budget looks much nicer.
 
 	
-### 15 minute discussion of experience with datasets:
+### 30 minute discussion of experience with datasets:
 	
-Selecting from the list of available datasets on http://asdfree.com/, course participants will discuss any publication history or experience using any of these datasets, and what research questions they have answered (or would like to answer) with any of the datasets (_instructor will take notes for post-break discussion_)
+Course participants will discuss any publication history or experience using any publicly available dataset, and what research questions they have answered (or would like to answer) with any publicly available dataset. (_instructor will take notes for post-break discussion_)
 
 
-### 45 minute whole class review of one single http://asdfree.com/ entry:
+### 30 minute review of one asdfree.com entry:
 
-The participants might collectively agree on which dataset they have most familiarity with or interest in.
+(The participants might collectively agree on which dataset they have most familiarity with or interest in.)
 
-Each dataset presented on this website includes three major components:
-
-1. Download automation or data acquisition
-
-2. Helpfully-noted analysis examples
-
-3. Replication of published estimates to prove correct methodology
-
-The instructor will walk through each of these segments for one dataset, with participants testing out the same R code on their local laptops
-
-Given the high similarity of the structure of each dataset on http://asdfree.com/, participants will ideally quickly understand that once they are able to get started using any of these entries, it's quite simple to apply the same knowledge to *all* of these entries.
-
+Each dataset presented on asdfree includes three major components: 1. Download automation or data acquisition; 2. Helpfully-noted analysis examples; 3. Replication of published estimates to prove correct methodology.  We will walk through each of these segments for one dataset, with participants testing out the same R code on their local laptops  Given the high similarity of the structure of each dataset, participants will ideally quickly understand that once they are able to get started using any of these entries, it's quite simple to apply the same knowledge to *all* of these entries.
 
 
 ### BREAK FOR SNACKS!
@@ -70,24 +58,14 @@ Given the high similarity of the structure of each dataset on http://asdfree.com
 
 ### 30 minute discussion of research goals across surveys
 
-Prior to break, all participants have shared one research question or topic that they are professionally interested in.  Now instructor will discuss appropriate datasets for those research questions.  This segment of the course will be somewhat reliant on my own professional knowledge of these different datasets.
+(_instructor will use notes from pre-break discussion_)
 
-As an example, if a participant mentions interest in health insurance coverage in the United States, the instructor might note which surveys to examine and also briefly remark on their strengths and weaknesses:
+As an example, if a participant mentions interest in health insurance coverage in the United States, we might review the strengths and weaknesses of different surveys on the topic.  SIPP interviews individuals every year for multiple years, and asks about every single month of coverage.  CPS interviews individuals with the full ASEC one time, asking for health insurance at the point of interview and also monthly through the prior year.  CPS also asks many labor force questions, and is representative at the state-level.  NHIS asks about health insurance only at the single interview, but also asks many health status and health behavior questions.  BRFSS only asks a single question about health insurance, but it has a large sample size, even at the state-level.
 
-* SIPP interviews individuals every year for multiple years, and asks about every single month of coverage
 
-* CPS interviews individuals with the full ASEC one time, asking for health insurance at the point of interview and also monthly through the prior year.  CPS also asks many labor force questions.
-
-* NHIS asks about health insurance only at the single interview, but also asks many health status and health behavior questions
-
-* BRFSS asks about health insurance only at the single interview, but also asks many health behavior questions
-
-* Many other surveys ask about health insurance (perhaps go down the list) but some do a better job than others at distinguishing Medicare from Medicaid from Obamacare from Employer-Sponsored Insurance and also some surveys do a better job than others at understanding any gaps in coverage
-
-			
 ### [remaining time] hands-on session
 
-Selecting any dataset from the list of available datasets on http://asdfree.com/, participants will follow a single entry from start to finish.
+Selecting any dataset from the list of available datasets on asdfree.com, participants will follow a single entry from start to finish.
 
 
 
