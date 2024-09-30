@@ -40,6 +40,7 @@ Both beginner or advanced R users are welcome, however some understanding of R s
 
 Fundamentally, a complex sample survey aims to save money on the transportation costs of its interviewers by sampling geographies first and then people (or businesses or structures) within the geographies.  So instead of sampling individuals nationwide, a survey administrator samples twenty towns and cities across the country, and then within those geographic areas, again samples multiple individuals.  Nationwide, everyone still has the same probability of being sampled, but once the first stage of sampling occurs - when geographies are sampled - then suddenly the residents of those sampled geographies have a much higher probability of inclusion and everyone else's inclusion probability goes to zero.  But now, instead of sending an in-person survey team to ten thousand different interviews across the country, they'll only need to travel to twenty.  Suddenly, the survey interviewer transportation budget looks much nicer.
 
+`?svymean` example code to show confint() incorrectly decreases with removal of clustering variable
 	
 ### 30 minute discussion of experience with datasets:
 	
