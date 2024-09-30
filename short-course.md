@@ -45,6 +45,7 @@ Fundamentally, a complex sample survey aims to save money on the transportation 
 	
 Course participants will discuss any publication history or experience using any publicly available dataset, and what research questions they have answered (or would like to answer) with any publicly available dataset. (_instructor will take notes for post-break discussion_)
 
+PDF pages 5 thru 8: https://academic.oup.com/jssam/article/11/4/743/7136601?login=false
 
 ### 30 minute review of one asdfree.com entry:
 
@@ -62,6 +63,7 @@ Each dataset presented on asdfree includes three major components: 1. Download a
 
 As an example, if a participant mentions interest in health insurance coverage in the United States, we might review the strengths and weaknesses of different surveys on the topic.  SIPP interviews individuals every year for multiple years, and asks about every single month of coverage.  CPS interviews individuals with the full ASEC one time, asking for health insurance at the point of interview and also monthly through the prior year.  CPS also asks many labor force questions, and is representative at the state-level.  NHIS asks about health insurance only at the single interview, but also asks many health status and health behavior questions.  BRFSS only asks a single question about health insurance, but it has a large sample size, even at the state-level.
 
+Figure #1: https://www.kff.org/medicare/issue-brief/retiree-health-benefits-going-going-nearly-gone
 
 ### [remaining time] hands-on session
 
