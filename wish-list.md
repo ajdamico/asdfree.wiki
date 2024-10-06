@@ -10,6 +10,10 @@ https://beta.ukdataservice.ac.uk/datacatalogue/studies/study?id=6614
 
 https://dataverse.ada.edu.au/dataverse/DSSLongitudinalStudies
 
+## Generations and Gender Survey (global NSFG?)
+
+https://www.ggp-i.org/generations-and-gender-survey/
+
 ## monitoring the future survey
 
 https://www.icpsr.umich.edu/web/NAHDAP/series/35
