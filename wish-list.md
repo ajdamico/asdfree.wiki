@@ -1,20 +1,24 @@
-## cnef cross national equivalent file
+### Household Finance and Consumption Survey (HFCS)
 
-## understanding society: the uk household longitudinal survey (heir to british household panel survey)
+https://www.ecb.europa.eu/stats/ecb_surveys/hfcs/html/index.en.html
+
+### cnef cross national equivalent file
+
+### understanding society: the uk household longitudinal survey (heir to british household panel survey)
 
 https://www.understandingsociety.ac.uk/documentation/access-data/
 
 https://beta.ukdataservice.ac.uk/datacatalogue/studies/study?id=6614
 
-## Household, Income and Labour Dynamics in Australia Survey (HILDA)
+### Household, Income and Labour Dynamics in Australia Survey (HILDA)
 
 https://dataverse.ada.edu.au/dataverse/DSSLongitudinalStudies
 
-## Generations and Gender Survey (global NSFG?)
+### Generations and Gender Survey (global NSFG?)
 
 https://www.ggp-i.org/generations-and-gender-survey/
 
-## monitoring the future survey
+### monitoring the future survey
 
 https://www.icpsr.umich.edu/web/NAHDAP/series/35
 
@@ -25,7 +29,8 @@ https://ncses.nsf.gov/explore-data/microdata
 https://ncsesdata.nsf.gov/datadownload/
 
 ### NSOAAP
-Evaluation@acl.hhs.gov said NSOAAP microdata to be posted in autumn 2024
+
+Evaluation@acl.hhs.gov said NSOAAP microdata (AGID 2.0 site to be launched) soon
 https://agid.acl.gov/
 
 ### Survey and Diary of Consumer Payment Choice 
@@ -42,17 +47,9 @@ https://www.newyorkfed.org/microeconomics/sce#/
 https://pop.umn.edu/data/nchat
 
 
-### National Longitudinal Survey of Public Health Systems
-
-e-mailed glen.mays@cuanschultz.edu for help matching published statistics
-
 ### reverted publications
 
 https://github.com/ajdamico/asdfree/tree/master/unpublished%20metadata
-
-### Household Finance and Consumption Survey (HFCS)
-
-https://www.ecb.europa.eu/stats/ecb_surveys/hfcs/html/index.en.html
 
 ### knhanes
 
