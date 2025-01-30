@@ -52,7 +52,7 @@ Course participants will discuss any publication history or experience using any
 
 PDF pages 5 thru 8: https://academic.oup.com/jssam/article/11/4/743/7136601?login=false
 
-### 30 minute review of one asdfree.com entry:
+### 30 minute review of CPS-ASEC entry: reproduce official census poverty rate, count, margin of error [top row of Table A-1](https://www2.census.gov/library/publications/2024/demo/p60-283.pdf#page=25)
 
 (The participants might collectively agree on which dataset they have most familiarity with or interest in.)
 
