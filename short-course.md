@@ -52,9 +52,9 @@ Course participants will discuss any publication history or experience using any
 
 PDF pages 5 thru 8: https://academic.oup.com/jssam/article/11/4/743/7136601?login=false
 
-### 30 minute review of CPS-ASEC entry: reproduce official census poverty rate, count, margin of error [top row of Table A-1](https://www2.census.gov/library/publications/2024/demo/p60-283.pdf#page=25)
+### 30 minute review of CPS-ASEC entry
 
-(The participants might collectively agree on which dataset they have most familiarity with or interest in.)
+reproduce official census poverty rate, count, margin of error [top row of Table A-1](https://www2.census.gov/library/publications/2024/demo/p60-283.pdf#page=25)
 
 Each dataset presented on asdfree includes three major components: 1. Download automation or data acquisition; 2. Helpfully-noted analysis examples; 3. Replication of published estimates to prove correct methodology.  We will walk through each of these segments for one dataset, with participants testing out the same R code on their local laptops.  Given the high similarity of the structure of each dataset, participants will ideally quickly understand that once they are able to get started using any of these entries, it's quite simple to apply the same knowledge to *all* of these entries.
 
@@ -71,6 +71,8 @@ As an example, if a participant mentions interest in health insurance coverage i
 Figure #1: https://www.kff.org/medicare/issue-brief/retiree-health-benefits-going-going-nearly-gone
 
 ### [remaining time] hands-on session
+
+Invite participants to return to future sessions (skipping the first hour) for follow-up workshops!
 
 Selecting any dataset from the list of available datasets on asdfree.com, participants will follow a single entry from start to finish.
 
