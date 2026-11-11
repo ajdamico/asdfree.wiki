@@ -1,6 +1,35 @@
+### Survey of Household Economics and Decisionmaking (SHED)
+
+https://www.federalreserve.gov/consumerscommunities/shed.htm
+
+	library(PracTools)
+	
+	library(haven)
+
+	tf <- tempfile()
+
+	shed_url <- "https://www.federalreserve.gov/consumerscommunities/files/SHED_public_use_data_2025_(STATA).zip"
+
+	download.file( shed_url , tf , mode = 'wb' )
+
+	shed_tbl <- read_stata( tf )
+
+	shed_df <- data.frame( shed_tbl )
+
+	names( shed_df ) <- tolower( names( shed_df ) )
+
+	# matches the 1.14 on
+	# https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-description.htm
+	PracTools::deff( shed_df[ , 'weight_pop' ] , type = 'kish' )
+
+	shed_design <- svydesign( ~ 1 , data = shed_df , weights = ~ weight_pop )
+
+
 ### Household Finance and Consumption Survey (HFCS)
 
 https://www.ecb.europa.eu/stats/ecb_surveys/hfcs/html/index.en.html
+
+https://github.com/pierre-lamarche/Household-Finance-and-Consumption-Survey/blob/master/2.%20Compute%20statistical%20tables%20(with%20SEs).R
 
 ### commercial building energy consumption survey
 
